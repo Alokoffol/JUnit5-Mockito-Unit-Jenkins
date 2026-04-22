@@ -35,12 +35,12 @@ mvn clean test
     Script Path: Jenkinsfile
 
     Запустить сборку
+```
 
----
 
 ## Структура проекта
 
-```text
+```
 src/test/java/
 ├── service/
 │   ├── CalculatorService.java
@@ -54,3 +54,4 @@ src/test/java/
 └── util/
     ├── StringUtils.java
     └── StringUtilsTest.java
+```
