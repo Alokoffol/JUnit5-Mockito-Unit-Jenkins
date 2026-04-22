@@ -1,38 +1,42 @@
 # JUnit5-Mockito-Unit-Jenkins
 
-## Описание
+## 📖 Описание
 
 Учебный проект для демонстрации **модульного тестирования** с использованием **JUnit 5** и **Mockito**.
 
 Проект включает тестирование:
-- Калькулятора (простые арифметические операции)
-- Сервиса пользователей (с моками репозитория)
-- Утилитных методов для работы со строками
+- ✅ **Калькулятора**: арифметические операции
+- ✅ **Сервиса пользователей**: использование Mockito, мокирование репозитория
+- ✅ **Утилитных методов**: работа со строками
 
-## Технологии
+## 🛠 Технологии
 
-- Java 17
-- JUnit 5
-- Mockito
-- Maven
-- Jenkins
+| Технология | Назначение |
+|------------|------------|
+| Java 17    | Язык программирования |
+| JUnit 5    | Фреймворк для модульного тестирования |
+| Mockito    | Библиотека для создания мок-объектов |
+| Maven      | Система сборки проекта |
+| Jenkins    | Инструмент непрерывной интеграции (CI/CD) |
 
-## Запуск тестов локально
+## 🚀 Запуск тестов локально
+
+Для запуска всех тестов и сборки проекта выполните команду в корне директории:
 
 ```bash
 mvn clean test
 
-## Запуск тестов локально
+## Запуск через Jenkins
 
-Создать Pipeline-задачу
+    Создать Pipeline-задачу
 
-Указать репозиторий:
-https://github.com/Alokoffol/JUnit5-Mockito-Unit-Jenkins
+    Указать репозиторий: https://github.com/Alokoffol/JUnit5-Mockito-Unit-Jenkins
 
-Script Path: Jenkinsfile
+    Script Path: Jenkinsfile
 
-Запустить сборку
-    
+    Запустить сборку
+
+---
 
 ## Структура проекта
 
@@ -40,12 +44,13 @@ Script Path: Jenkinsfile
 src/test/java/
 ├── service/
 │   ├── CalculatorService.java
+│   ├── CalculatorServiceTest.java
 │   ├── User.java
 │   ├── UserRepository.java
 │   └── UserService.java
 ├── tests/
 │   ├── StringUtilsTest.java
-│   ├── CalculatorServiceTest.java
 │   └── UserServiceTest.java
 └── util/
-    └── StringUtils.java
+    ├── StringUtils.java
+    └── StringUtilsTest.java
